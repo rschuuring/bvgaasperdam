@@ -43,6 +43,17 @@ HTACCESS_KOP = """# BV Gaasperdam: eenvoudige site zonder WordPress (oktober 202
 DirectoryIndex index.html
 Options -Indexes
 
+# Browsers vragen bij elk bezoek of pagina's, opmaak en scripts nog actueel zijn,
+# zodat iedereen meteen de nieuwste versie ziet. Afbeeldingen en PDF's mogen een dag bewaard worden.
+<IfModule mod_headers.c>
+  <FilesMatch "\\.(html|css|js|php)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\\.(png|jpg|jpeg|svg|ico|pdf)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>
+
 RewriteEngine On
 
 # Altijd via https://www.bvgaasperdam.nl
