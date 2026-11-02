@@ -36,7 +36,7 @@ Het menu, de kop en de voettekst staan op elke pagina. Pas je het menu aan, doe 
 
 - **Nieuwsbericht toevoegen:** zet een nieuw `<article>` bovenaan in `nieuws.html`, en vervang op `index.html` het oudste van de twee berichten onder "Laatste nieuws".
 - **Speeltijden wijzigen:** het schema staat op `index.html` en `spelen.html`, en in het Engels op `en/index.html` en `en/spelen.html`. Pas alle vier aan.
-- **Nieuw seizoen:** werk op `competitie.html` de teamindeling (één `<div class="team">` per team), de links naar toernooi.nl en het seizoen in de kop bij. Pas ook de teamkeuze in het inschrijfformulier aan (`<select name="team">` op `lid-worden.html`).
+- **Nieuw seizoen:** werk op `competitie.html` de teamindeling (één `<div class="team">` per team), de links naar toernooi.nl en het seizoen in de kop bij.
 - **Contributie:** pas de tabel op `lid-worden.html` aan, met de datum van de ALV.
 - **Bestuur:** pas de tabel op `vereniging.html` aan.
 - **Links naar andere websites** openen in een nieuw venster: geef ze `target="_blank" rel="noopener"` mee.

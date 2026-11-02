@@ -63,7 +63,6 @@ $velden = [
 if ($soort === 'recreant') {
     $velden['speelavond'] = ['Voorkeur speelavond', false];
 } elseif ($soort === 'competitie') {
-    $velden['team'] = ['Welk team', true];
     $velden['speelavond_comp'] = ['Speelavond', false];
 } else {
     $velden['telefoon_ouder'] = ['Telefoon ouder/verzorger', true];

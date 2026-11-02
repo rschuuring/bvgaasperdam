@@ -15,7 +15,7 @@
 <link rel="alternate" hreflang="nl" href="../lid-worden.html">
 <script src="../assets/site.js?v=4" defer></script>
 <script src="../assets/jspdf.umd.min.js" defer></script>
-<script src="../assets/inschrijven.js?v=4" defer></script>
+<script src="../assets/inschrijven.js?v=5" defer></script>
 </head>
 <body>
 <a class="skip" href="#inhoud">Skip to content</a>
@@ -115,18 +115,7 @@
           <label class="check"><input type="checkbox" name="speelavond[]" value="Woensdag 21.00 - 23.00"> Wednesday 21:00–23:00</label>
         </fieldset>
 
-        <div class="row2" data-voor="competitie">
-          <label>Which team
-            <select name="team" required>
-              <option value="">Choose…</option>
-              <option>BV Gaasperdam 1</option><option>BV Gaasperdam 2</option><option>BV Gaasperdam 3</option>
-              <option>BV Gaasperdam 4</option><option>BV Gaasperdam 5</option><option>BV Gaasperdam 6</option>
-              <option>BV Gaasperdam H1</option><option value="Invaller">Substitute</option>
-              <option value="Nog niet bekend">Not known yet</option>
-            </select>
-          </label>
-          <label>Playing evening<input name="speelavond_comp" placeholder="e.g. Tuesday and Thursday"></label>
-        </div>
+        <label data-voor="competitie">Playing evening<input name="speelavond_comp" placeholder="e.g. Tuesday and Thursday"></label>
 
         <fieldset data-voor="jeugd"><legend>Fees</legend>
           <label class="check"><input type="radio" name="betaling" value="iban" required> I pay myself (IBAN)</label>

@@ -205,7 +205,6 @@
         });
         y += 3;
       } else {
-        regel("Welk team", v("team"));
         regel("Speelavond", v("speelavond_comp"));
       }
       regel("Datum van inschrijving", datumNL(v("datum")));
