@@ -198,7 +198,7 @@
       regel("Datum lidmaatschap", datumNL(v("datum")));
     } else {
       if (s === "recreant") {
-        const gekozen = leeg ? [] : [...form.querySelectorAll('[name="speelavond[]"]:checked')].map(i => i.value);
+        const gekozen = leeg ? [] : [...form.querySelectorAll('[name="speelavond"]:checked')].map(i => i.value);
         label("Voorkeur speelavond");
         ["Dinsdag 19.30 - 21.30", "Woensdag 19.00 - 21.00", "Woensdag 21.00 - 23.00"].forEach(o => {
           vakje(X, gekozen.includes(o)); doc.text(o, X + 6, y); y += 6.5;
